@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: drawdown-decision-explainer
+server:
+  port: 8080
