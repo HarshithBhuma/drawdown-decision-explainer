@@ -1,0 +1,7 @@
+{
+  "facilityId": "FAC-001",
+  "borrowerStatus": "ACTIVE",
+  "facilityLimit": 5000000,
+  "currentUtilized": 1200000,
+  "requestedAmount": 500000
+}
