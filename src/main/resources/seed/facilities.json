@@ -1,0 +1,25 @@
+{
+  "facilities": [
+    {
+      "facilityId": "FAC-001",
+      "borrower": "Synthetic Borrower A",
+      "borrowerStatus": "ACTIVE",
+      "facilityLimit": 5000000,
+      "currentUtilized": 1200000
+    },
+    {
+      "facilityId": "FAC-002",
+      "borrower": "Synthetic Borrower B",
+      "borrowerStatus": "ACTIVE",
+      "facilityLimit": 2000000,
+      "currentUtilized": 1650000
+    },
+    {
+      "facilityId": "FAC-003",
+      "borrower": "Synthetic Borrower C",
+      "borrowerStatus": "SUSPENDED",
+      "facilityLimit": 1000000,
+      "currentUtilized": 100000
+    }
+  ]
+}
